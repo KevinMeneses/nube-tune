@@ -2,7 +2,7 @@ desc:Nube Tune - afinador automatico (autotune: escalas, notas dibujadas, veloci
 //tags: autotune pitch correction tuner vocal formant psola scale midi
 //author: Kev Meneses + Claude (Claude Code)
 //license: GPL-3.0-or-later
-//version: 1.2.0
+//version: 1.2.1
 
 slider1:20<0,400,1>-Velocidad (ms; 0 = robot)
 slider2:0<0,100,1>-Humanizar (%)
